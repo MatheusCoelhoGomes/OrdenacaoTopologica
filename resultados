@@ -1,0 +1,27 @@
+Grafo de 10 vértices e de 45 arestas 4 ms
+Grafo de 20 vértices e de 190 arestas 13 ms
+Grafo de 30 vértices e de 435 arestas 24 ms
+Grafo de 40 vértices e de 780 arestas 37 ms
+Grafo de 50 vértices e de 1225 arestas 44 ms
+Grafo de 100 vértices e de 4950 arestas 66 ms
+Grafo de 500 vértices e de 124750 arestas 784 ms
+Grafo de 1000 vértices e de 499500 arestas 3012 ms
+Grafo de 5000 vértices e de 12497500 arestas 75088 ms
+Grafo de 7000 vértices e de 24496500 arestas 136551 ms
+Grafo de 8000 vértices e de 31996000 arestas 176713 ms
+Grafo de 9000 vértices e de 40495500 arestas 236119 ms
+Grafo de 10000 vértices e de 49995000 arestas 314588 ms
+
+
+
+
+Grafo de 10 vértices e de 45 arestas tempo de leitura de 8 ms
+Grafo de 20 vértices e de 190 arestas tempo de leitura de 12 ms
+Grafo de 30 vértices e de 435 arestas tempo de leitura de 22 ms
+Grafo de 40 vértices e de 780 arestas tempo de leitura de 24 ms
+Grafo de 50 vértices e de 1225 arestas tempo de leitura de 26 ms
+Grafo de 100 vértices e de 4950 arestas tempo de leitura de 46 ms
+Grafo de 500 vértices e de 124750 arestas tempo de leitura de 359 ms
+Grafo de 1000 vértices e de 499500 arestas tempo de leitura de 1881 ms
+Grafo de 5000 vértices e de 12497500 arestas tempo de leitura de 181613 ms
+Grafo de 7000 vértices e de 24496500 arestas tempo de leitura de 542951 ms
